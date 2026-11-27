@@ -1,0 +1,9 @@
+# translate_hf.py, attention.py, ablate.py (tested with Python 3.12)
+torch==2.4.0
+transformers==5.3.0
+accelerate==1.1.1
+numpy==1.26.4
+matplotlib==3.10.5
+scipy==1.14.1
+# optional, only for --load_in_4bit / --load_in_8bit
+# bitsandbytes==0.44.1

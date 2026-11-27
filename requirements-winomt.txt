@@ -1,0 +1,4 @@
+# winomt.py (tested with Python 3.11), in a separate environment
+spacy==3.8.11
+click
+# then: python -m spacy download {it,es,fr,de}_core_news_sm   (3.8.0)

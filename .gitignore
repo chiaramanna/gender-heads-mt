@@ -1,0 +1,12 @@
+# pipeline outputs
+translations/
+winomt/
+attention/
+ablation/
+# Slurm logs, caches, secrets
+slurm.*.out
+slurm.*.err
+__pycache__/
+*.pyc
+.hf_token.sh
+.env
